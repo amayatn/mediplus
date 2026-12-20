@@ -1,0 +1,20 @@
+{% extends 'dashboard_base.html' %}
+{% load static %}
+{% block content %}
+
+        {% include 'sidebar.html' %}
+
+        <main class="main-content">
+            {% include 'topbar.html' %}
+
+            <section class="page-content">
+          <main class="dashboard-content">
+    <h2 class="mb-4">
+        Welcome {{ user }} to Mediplus Admin Dashboard</h2>
+        <p>This is your dashboard where you can manage doctors, appointments, and settings.</p>
+</main>
+             
+            </section>
+        </main>
+
+   {% endblock %}
